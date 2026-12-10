@@ -647,15 +647,12 @@ note (marked `OPEN ENROLLMENT NOTE` in the page) when that season closes.
 
 **Masters Training is year-round from 2027** (no Spring/Fall seasons). The Adult page has
 one open card, "2027 Masters Training Team - Year-Round" (`#masters2027`), with TWO
-weekly tables (its Register button is commented out in the page, marked `REGISTER BUTTON`,
-until the owner says registration is open; the link is `register_link` for
-`masters-training`, and the home page's Adult event needs it put back in its `register`
-cell too): `masters-winter` rows = the schedule before
+weekly tables and a Register button (link: `register_link` for `masters-training`; the
+home page's Adult event has the same link in its `register` cell): `masters-winter` rows = the schedule before
 Daylight Saving Time (from January 2), `masters-training` rows = the schedule after it
 (from March 16); each table's label is that programme's `term` + `start`. Every session
 is 2 hours, so practice times are written as ranges ("6:45p - 8:45p"). The note at the
-top of the Masters section (marked `REGISTRATION NOTE`) says 2027 registration opens
-soon. Masters Skills has no card until its times and dates are set: a callout (marked
+top of the Masters section (marked `REGISTRATION NOTE`) says 2027 registration is open. Masters Skills has no card until its times and dates are set: a callout (marked
 `SKILLS REGISTRATION NOTE`) says when registration opens and uses
 `season("masters-skills", "practice_days")`.
 

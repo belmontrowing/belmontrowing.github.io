@@ -33,9 +33,9 @@ source("../R/schedule.R")   # seasonal facts and tables come from schedule.xlsx
 ![](/images/oars-long-on-paper.svg){alt=""}
 :::
 
-<!-- REGISTRATION NOTE: change or remove this block when 2027 registration opens -->
+<!-- REGISTRATION NOTE: remove this block when 2027 registration closes -->
 ::: {.info-box .info-open}
-### `r season("masters-training", "year")` Masters Training Registration Opens Soon
+### `r season("masters-training", "year")` Masters Training Is Open for Registration
 
 Starting in `r season("masters-training", "year")`, Masters Training becomes a year-round program. [See the `r season("masters-training", "year")` schedule and registration below.](#masters2027)
 :::
@@ -59,12 +59,9 @@ All Masters Training Team lineups (practice and racing) are determined by the se
 ::: {.season-head}
 ### `r season("masters-training", "year")` Masters Training Team - Year-Round {#masters2027}
 
-<!-- REGISTER BUTTON hidden until registration opens. To show it, put these three lines back
-     here, without the comment marks:
 ::: {.btn-row}
 [Register](`r season("masters-training", "register_link")`){.btn-brc}
 :::
--->
 :::
 
 Starting `r season("masters-winter", "start")`, Masters Training is a year-round program, with `r season("masters-training", "fee")`. Fees are paid through our organization’s management system – iCrew. **Every session is 2 hours**; the start and end times are shown below. Fee/costs for Regattas are handled separately.
