@@ -41,7 +41,8 @@
       program = c("youth", "youth-winter", "masters-training", "masters-skills", "masters-winter", "masters",
                   "adult-learn-to-row", "youth-summer", "collegiate", "independent"),
       item    = c("year", "term", "start", "end", "fee", "practice_days", "groups",
-                  "meets", "regatta_season", "months", "register_link"))),
+                  "meets", "regatta_season", "months", "register_link",
+                  "register_link_rec", "register_link_competitive"))),
   practices = list(
     columns  = c("program", "day", "time", "activity", "groups"),
     required = c("program", "day", "time", "activity"),
@@ -330,7 +331,7 @@ season <- function(program, item, case = c("as-is", "upper", "lower")) {
   }
   v <- gsub("\n", " ", hit[1], fixed = TRUE)
   v <- switch(case, upper = toupper(v), lower = tolower(v), v)
-  if (item == "register_link") v else .brc_md(v)
+  if (startsWith(item, "register_link")) v else .brc_md(v)
 }
 
 #' How many sessions a program has, as text (e.g. "3"), for sentences.

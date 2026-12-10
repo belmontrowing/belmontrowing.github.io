@@ -128,7 +128,7 @@ website in the same order as in the tab. Fully blank rows are ignored.
 | Tab | Columns | What it drives |
 |---|---|---|
 | `README` | — | Plain-English instructions for whoever opens the file. Not read by R. |
-| `seasons` | `program`, `item`, `value`, `used on the website` | Single facts in sentences and headings: `year`, `term`, `start`, `end`, `fee`, `practice_days`, `groups`, `meets`, `regatta_season`, `months`, `register_link`. One row per fact; the last column (ignored by R) says where it appears. |
+| `seasons` | `program`, `item`, `value`, `used on the website` | Single facts in sentences and headings: `year`, `term`, `start`, `end`, `fee`, `practice_days`, `groups`, `meets`, `regatta_season`, `months`, `register_link` (+ `register_link_rec` and `register_link_competitive`, the two Youth 2027 Register buttons). One row per fact; the last column (ignored by R) says where it appears. |
 | `practices` | `program`, `day`, `time`, `activity`, `groups` | The Sunday–Saturday weekly tables (Youth, Youth Winter, Masters Winter, Masters Training, Masters Skills) **and** the small Season / Days / Times tables on the Adult page. `groups` is optional (Youth only; shown as a second row). |
 | `regattas` | `program`, `date`, `regatta`, `location` | Youth and Masters regatta tables. |
 | `sessions` | `program`, `dates`, `time`, `price`, `link` | Adult Learn To Row Date/Time table and session count; Youth Learn-To-Row and Development lines (these need `price`, and `link` while they are shown as links). |
@@ -651,7 +651,15 @@ weekly tables and a Register button (link: `register_link` for `masters-training
 home page's Adult event has the same link in its `register` cell): `masters-winter` rows = the schedule before
 Daylight Saving Time (from January 2), `masters-training` rows = the schedule after it
 (from March 16); each table's label is that programme's `term` + `start`. Every session
-is 2 hours, so practice times are written as ranges ("6:45p - 8:45p"). The note at the
+is 2 hours, so practice times are written as ranges ("6:45p - 8:45p").
+
+**The Youth Team is year-round from 2027 too**, with two teams, Youth - Recreational/Novice
+and Youth - Competitive. The Youth page has one open card, "2027 Youth Team - Year-Round"
+(`#youth2027`), with two Register buttons (`register_link_rec` / `register_link_competitive`
+for `youth` in `seasons`; the home page has one event per team with the same links) and
+two weekly tables: `youth-winter` = before Daylight Saving Time, `youth` = after it. The
+`groups` cell of each practice says which team rows that day (`Rec/Competitive` or
+`Competitive Only`). The Youth page's `REGISTRATION NOTE` says 2027 registration is open. The note at the
 top of the Masters section (marked `REGISTRATION NOTE`) says 2027 registration is open. Masters Skills has no card until its times and dates are set: a callout (marked
 `SKILLS REGISTRATION NOTE`) says when registration opens and uses
 `season("masters-skills", "practice_days")`.
@@ -1205,7 +1213,7 @@ What Google reads is mostly set up once and works by itself. The parts a person 
 ### Anchors other pages link to (keep these ids)
 
 - about: `coaches`, `boardmembers`, `history1`, `policies`, `location`, `donate`
-- youth: `youth`, `youthwinter`, `youthLTR` (home page links here)
+- youth: `youth`, `youth2027`, `youthLTR` (home page links here)
 - adult: `masters`, `masters2027`, `devo`, `adultltr` (home page links here), `masterregattas`
 - other: `collegiate`, `roar`, `private`, `independent` (adult page links to `#independent`)
 

@@ -30,11 +30,11 @@ source("../R/schedule.R")   # seasonal facts and tables come from schedule.xlsx
 ![](/images/oars-long-on-paper.svg){alt=""}
 :::
 
-<!-- OPEN ENROLLMENT NOTE: remove this block when Winter Training closes -->
+<!-- REGISTRATION NOTE: remove this block when 2027 registration closes -->
 ::: {.info-box .info-open}
-### `r season("youth-winter", "term")` Is Open for Enrollment
+### `r season("youth", "year")` Youth Team Is Open for Registration
 
-Youth Winter Training is open now. [See the details and registration below.](#youthwinter)
+Starting in `r season("youth", "year")`, the Youth Team becomes a year-round program with two teams: Youth - Recreational/Novice and Youth - Competitive. [See the `r season("youth", "year")` schedule and registration below.](#youth2027)
 :::
 
 ## YOUTH TEAM {#youth}
@@ -53,34 +53,26 @@ Special exceptions can be requested using our [contact link](/contact/index.qmd)
 We offer financial aid for programs based on need. These scholarships are limited by fund availability. To learn more contact us [here](/contact/index.qmd).
 :::
 
-<!-- WINTER TRAINING (open season card): facts and table from the youth-winter rows of schedule.xlsx -->
+<!-- 2027 YEAR-ROUND PROGRAM (open): two teams, two weekly tables (youth-winter = before
+     Daylight Saving Time, youth = after it); the second row of each table shows which team rows that day -->
 :::: {.season-card}
 ::: {.season-head}
-### `r season("youth-winter", "year")` Youth Team - `r season("youth-winter", "term")` {#youthwinter}
+### `r season("youth", "year")` Youth Team - Year-Round {#youth2027}
 
 ::: {.btn-row}
-[Register](`r season("youth-winter", "register_link")`){.btn-brc}
+[Register: Rec/Novice](`r season("youth", "register_link_rec")`){.btn-brc} [Register: Competitive](`r season("youth", "register_link_competitive")`){.btn-brc}
 :::
 :::
 
-Welcome to the Youth Winter Training team for `r season("youth-winter", "months")` `r season("youth-winter", "year")`.  `r season("youth-winter", "practice_days")`
+Starting `r season("youth-winter", "start")`, the Youth Team is a year-round program with two teams. **Youth - Recreational/Novice** rows on Thursdays (training with Coach Q), Fridays and Saturdays. **Youth - Competitive** rows on all the days shown below. The second line under each day shows which team practices that day. Fees are paid through our organization’s management system – iCrew. Fee/costs for Regattas and Strength Training are handled and paid separately.
+
+**`r season("youth-winter", "term")`: from `r season("youth-winter", "start")`**
 
 ```{r}
 weekly_table("youth-winter")
 ```
-::::
 
-<!-- FALL SEASON (completed season card: a status note instead of the Register button) -->
-:::: {.season-card}
-::: {.season-head}
-### `r season("youth", "year")` Youth Team - `r season("youth", "term")` Season
-
-::: {.status-note}
-The season has completed. Please stay tuned for 2027 scheduling.
-:::
-:::
-
-The `r season("youth", "year")` Youth `r season("youth", "term")` Season starts on `r season("youth", "start")`. For the `r season("youth", "term")`, BRC is offering programming for `r season("youth", "groups")`, with more frequent rowing days for the older and more experienced youth rowers.  The season consists of on-the-water practices (weather permitting) on `r season("youth", "practice_days")`.  There is a weekly, optional but recommended, strength training session at the Riverside Athletic Club, across from Belmont Rowing Center. Our Youth Parent Liaison(s) will help organize directly with Coach Q. Fees are paid up-front for the season or on a monthly payment schedule through our organization’s management system – iCrew. The fee for the `r season("youth", "term")` season is `r season("youth", "fee")`.  Fee/costs for Regattas and Strength Training are handled and paid separately.
+**`r season("youth", "term")`: from `r season("youth", "start")`**
 
 ```{r}
 weekly_table("youth")
