@@ -55,7 +55,7 @@ Belmont Rowing Center promotes the growing sport of rowing through educational, 
 :::
 
 <!-- CLUB PROGRAMMING: four photo cards -->
-## CLUB PROGRAMMING
+## BRC PROGRAMMING
 
 :::: {.card-grid}
 
@@ -99,7 +99,7 @@ home_events()
 ::: {.band .band-white}
 :::: {.two-col .split}
 ::: {}
-## Our Club
+## Our Organization
 :::
 
 ::: {}

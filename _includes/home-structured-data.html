@@ -1,7 +1,7 @@
 <!--
-  CLUB DETAILS FOR GOOGLE (home page only; added to the page's <head> by
+  ORGANIZATION DETAILS FOR GOOGLE (home page only; added to the page's <head> by
   `include-in-header:` in index.qmd). Visitors never see this; search engines read it
-  to know the club's name, address, email, map position and social accounts.
+  to know the organization's name, address, email, map position and social accounts.
   Keep it in step with the footer in _quarto.yml: if the address, email or a social
   link changes there, change it here too. It is JSON: keep every "quote", comma and
   bracket; no comma after the last item in a list. See "Search engines" in CLAUDE.md.
@@ -11,8 +11,8 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "SportsClub",
-      "@id": "https://www.belmontrowing.org/#club",
+      "@type": "SportsOrganization",
+      "@id": "https://www.belmontrowing.org/#organization",
       "name": "Belmont Rowing Center",
       "alternateName": "BRC",
       "url": "https://www.belmontrowing.org/",
@@ -52,7 +52,7 @@
       "@id": "https://www.belmontrowing.org/#website",
       "name": "Belmont Rowing Center",
       "url": "https://www.belmontrowing.org/",
-      "publisher": { "@id": "https://www.belmontrowing.org/#club" }
+      "publisher": { "@id": "https://www.belmontrowing.org/#organization" }
     }
   ]
 }

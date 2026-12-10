@@ -60,9 +60,9 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <!--
-  CLUB DETAILS FOR GOOGLE (home page only; added to the page's <head> by
+  ORGANIZATION DETAILS FOR GOOGLE (home page only; added to the page's <head> by
   `include-in-header:` in index.qmd). Visitors never see this; search engines read it
-  to know the club's name, address, email, map position and social accounts.
+  to know the organization's name, address, email, map position and social accounts.
   Keep it in step with the footer in _quarto.yml: if the address, email or a social
   link changes there, change it here too. It is JSON: keep every "quote", comma and
   bracket; no comma after the last item in a list. See "Search engines" in CLAUDE.md.
@@ -72,8 +72,8 @@ ul.task-list li input[type="checkbox"] {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "SportsClub",
-      "@id": "https://www.belmontrowing.org/#club",
+      "@type": "SportsOrganization",
+      "@id": "https://www.belmontrowing.org/#organization",
       "name": "Belmont Rowing Center",
       "alternateName": "BRC",
       "url": "https://www.belmontrowing.org/",
@@ -113,7 +113,7 @@ ul.task-list li input[type="checkbox"] {
       "@id": "https://www.belmontrowing.org/#website",
       "name": "Belmont Rowing Center",
       "url": "https://www.belmontrowing.org/",
-      "publisher": { "@id": "https://www.belmontrowing.org/#club" }
+      "publisher": { "@id": "https://www.belmontrowing.org/#organization" }
     }
   ]
 }
@@ -267,8 +267,8 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="./images/oars-long-on-white.svg" class="img-fluid" alt=""> <img src="./images/oars-long-on-white.svg" class="img-fluid" alt=""></p>
 </div>
 <!-- CLUB PROGRAMMING: four photo cards -->
-<section id="club-programming" class="level2">
-<h2 data-anchor-id="club-programming">CLUB PROGRAMMING</h2>
+<section id="brc-programming" class="level2">
+<h2 data-anchor-id="brc-programming">BRC PROGRAMMING</h2>
 <div class="card-grid">
 <div class="photo-card">
 <p><img src="./images/home-card-youth.jpg" class="bg img-fluid" style="object-position: top" alt=""></p>
@@ -295,10 +295,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="events">
 <section id="adult" class="level3 event">
 <h3 data-anchor-id="adult"><a href="./adult/index.html">Adult</a></h3>
-<p>Winter Training: November 15-December 31</p>
-<div class="btn-row">
-<p><a href="https://icrew.club/smurl?t=crp&amp;id=4962" class="btn-brc">Register</a></p>
-</div>
+<p>2027 Masters Training: year-round, starting January 2</p>
 </section>
 <section id="youth" class="level3 event">
 <h3 data-anchor-id="youth"><a href="./youth/index.html">Youth</a></h3>
@@ -312,8 +309,8 @@ ul.task-list li input[type="checkbox"] {
 <!-- OUR CLUB: mission as a lead, offerings, core activities as a checklist -->
 <div class="band band-white">
 <div class="two-col split">
-<section id="our-club" class="level2">
-<h2 data-anchor-id="our-club">Our Club</h2>
+<section id="our-organization" class="level2">
+<h2 data-anchor-id="our-organization">Our Organization</h2>
 </section>
 <div>
 <div class="lead">

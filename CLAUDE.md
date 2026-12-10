@@ -101,6 +101,11 @@ the MX records send email to Google. Do not change the MX or TXT records.
   relative links that work from any folder. Never write `src="/..."` or
   `href="/..."` inside raw HTML, because the site may live in a sub-folder on GitHub Pages.
 - Copy from the club is kept **word for word**, typos included. Fix them only when the owner asks.
+- **Wording: BRC is an organization, not a club, and has rowers, not members.** On the
+  website never call BRC a "club" or its rowers "members" (use "organization" and "rowers").
+  Exceptions: proper names of other organizations ("UNC Men's Rowing Club"), board titles
+  ("Board Members", "Member-At-Large"), and USRowing's own "USRowing membership".
+  (These notes still say "club" for the design history; that is not website text.)
 - **Seasonal facts are never typed into pages again.** Dates, times, fees, season years and
   terms, regattas, sessions and prices come from `schedule.xlsx` through the functions in
   `R/schedule.R`. Change the workbook, not the `.qmd`.
@@ -162,8 +167,8 @@ or `source("R/schedule.R")` on the home page). Chunk options (`echo`, `warning`,
 |---|---|---|
 | `` `r season(program, item)` `` | One fact, inline in a sentence or heading. `case = "upper"` / `"lower"` changes capitals. | youth (heading, season sentence, fee, regatta heading, camp heading, Winter welcome sentence incl. its practice times), adult (Masters Winter welcome sentence incl. its practice times, Masters headings, sentences, LTR heading and intro, LTR Register link, regattas heading), other (collegiate months, independent heading) |
 | `` `r session_count(program)` `` | Number of sessions, e.g. "3" | adult (LTR intro sentence) |
-| `weekly_table(program)` | Sunday–Saturday table | youth (`youth-winter`, `youth`), adult (`masters-winter`, `masters-training`, `masters-skills`) |
-| `season_summary(program)` | Season / Days / Times table (narrow) | adult ×2 |
+| `weekly_table(program)` | Sunday–Saturday table | youth (`youth-winter`, `youth`), adult (`masters-winter` and `masters-training`, the two 2027 Masters Training schedules) |
+| `season_summary(program)` | Season / Days / Times table (narrow) | not used at the moment (was the Adult Fall cards) |
 | `regatta_table(program)` | Date / Regatta / Location | youth (`youth`), adult (`masters`) |
 | `session_table(program)` | Date / Time | adult (`adult-learn-to-row`) |
 | `session_links(program, links = TRUE)` | Bold lines "dates, sessions run from time (price)", each linking to its sign-up; `links = FALSE` shows them as plain bold text (no `link` needed) | youth (`youth-learn-to-row`, `youth-development`; currently `links = FALSE` because the 2026 summer season is over; wrapped in `.date-list`) |
@@ -637,10 +642,22 @@ The season has completed. Please stay tuned for 2027 scheduling.
 
 While a Winter Training season is open, both Youth and Adult start their first band with an
 **open-enrollment note** (above the first `##`, under the oars row), linking down to the
-open card: Youth to `#youthwinter` (an id on the Youth Winter card heading), Adult to the
-**MASTERS WINTER TRAINING** section `#masterswinter` (its own band after Masters Skills,
-because it is for both Masters teams; also in the Adult jump links). Remove the note
-(marked `OPEN ENROLLMENT NOTE` in the page) when that season closes.
+open card: Youth to `#youthwinter` (an id on the Youth Winter card heading). Remove the
+note (marked `OPEN ENROLLMENT NOTE` in the page) when that season closes.
+
+**Masters Training is year-round from 2027** (no Spring/Fall seasons). The Adult page has
+one open card, "2027 Masters Training Team - Year-Round" (`#masters2027`), with TWO
+weekly tables (its Register button is commented out in the page, marked `REGISTER BUTTON`,
+until the owner says registration is open; the link is `register_link` for
+`masters-training`, and the home page's Adult event needs it put back in its `register`
+cell too): `masters-winter` rows = the schedule before
+Daylight Saving Time (from January 2), `masters-training` rows = the schedule after it
+(from March 16); each table's label is that programme's `term` + `start`. Every session
+is 2 hours, so practice times are written as ranges ("6:45p - 8:45p"). The note at the
+top of the Masters section (marked `REGISTRATION NOTE`) says 2027 registration opens
+soon. Masters Skills has no card until its times and dates are set: a callout (marked
+`SKILLS REGISTRATION NOTE`) says when registration opens and uses
+`season("masters-skills", "practice_days")`.
 
 ```markdown
 ::: {.info-box .info-open}
@@ -906,7 +923,7 @@ phones. Portraits are cropped 4:5 from the top: for an action photo, make a tigh
 - **Upcoming events**: `home_events()` writes `:::: {.events}` with one `::: {.event}` Card
   per heading (heading link with arrow, lines, Register button); 2–3 across from tablets up.
   Put the `## Upcoming Events` heading stacked above the chunk.
-- **Split** (home only: "Our Club", "Our Core Activities"): heading left (4), content right (8).
+- **Split** (home only: "Our Organization", "Our Core Activities"): heading left (4), content right (8).
 
 ```markdown
 :::: {.two-col .split}
@@ -940,7 +957,7 @@ Pick the surface: `-on-white` on a `.band-white`, `-on-paper` on a `.band-light`
 `-on-navy` on navy (the shafts are filled with the surface colour so the crossing reads).
 Always `alt=""`: it is decorative, no words. Three components:
 
-- **Oars row** (home page, between the intro and CLUB PROGRAMMING): two long pairs side by
+- **Oars row** (home page, between the intro and BRC PROGRAMMING): two long pairs side by
   side, filling the content width; one pair below 576px.
 
   ```markdown
@@ -1192,7 +1209,7 @@ What Google reads is mostly set up once and works by itself. The parts a person 
 
 - about: `coaches`, `boardmembers`, `history1`, `policies`, `location`, `donate`
 - youth: `youth`, `youthwinter`, `youthLTR` (home page links here)
-- adult: `masters`, `devo`, `masterswinter`, `adultltr` (home page links here), `masterregattas`
+- adult: `masters`, `masters2027`, `devo`, `adultltr` (home page links here), `masterregattas`
 - other: `collegiate`, `roar`, `private`, `independent` (adult page links to `#independent`)
 
 Ids are case-sensitive: `#adultltr` and `#adultLTR` are different.

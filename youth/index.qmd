@@ -44,7 +44,7 @@ Our Youth Team is for middle and high school youth (starting ~12 years old) who 
 ::: {.note}
 **Join our Youth Rowing Charlotte area team today or at any time during the season and become part of a vibrant community!**
 
-Special exceptions can be requested using our [contact form](/contact/index.qmd).
+Special exceptions can be requested using our [contact link](/contact/index.qmd).
 :::
 
 ::: {.info-box}
@@ -80,7 +80,7 @@ The season has completed. Please stay tuned for 2027 scheduling.
 :::
 :::
 
-The `r season("youth", "year")` Youth `r season("youth", "term")` Season starts on `r season("youth", "start")`. For the `r season("youth", "term")`, BRC is offering programming for `r season("youth", "groups")`, with more frequent rowing days for the older and more experienced youth rowers.  The season consists of on-the-water practices (weather permitting) on `r season("youth", "practice_days")`.  There is a weekly, optional but recommended, strength training session at the Riverside Athletic Club, across from Belmont Rowing Center. Our Youth Parent Liaison(s) will help organize directly with Coach Q. Fees are paid up-front for the season or on a monthly payment schedule through our club management system – iCrew. The fee for the `r season("youth", "term")` season is `r season("youth", "fee")`.  Fee/costs for Regattas and Strength Training are handled and paid separately.
+The `r season("youth", "year")` Youth `r season("youth", "term")` Season starts on `r season("youth", "start")`. For the `r season("youth", "term")`, BRC is offering programming for `r season("youth", "groups")`, with more frequent rowing days for the older and more experienced youth rowers.  The season consists of on-the-water practices (weather permitting) on `r season("youth", "practice_days")`.  There is a weekly, optional but recommended, strength training session at the Riverside Athletic Club, across from Belmont Rowing Center. Our Youth Parent Liaison(s) will help organize directly with Coach Q. Fees are paid up-front for the season or on a monthly payment schedule through our organization’s management system – iCrew. The fee for the `r season("youth", "term")` season is `r season("youth", "fee")`.  Fee/costs for Regattas and Strength Training are handled and paid separately.
 
 ```{r}
 weekly_table("youth")
@@ -115,7 +115,7 @@ The season has completed. Please stay tuned for 2027 scheduling.
 :::
 :::
 
-Rowing is a great team-oriented sport that is low-impact, provides a full-body workout, and teaches focus & drive. Each of our summer camps teaches the fundamentals of rowing, understanding that campers have probably never touched an oar before. Experienced members of our youth team assist the learn to row camps, mentoring new rowers. Rowers should be at least 12 years old or in 6th grade
+Rowing is a great team-oriented sport that is low-impact, provides a full-body workout, and teaches focus & drive. Each of our summer camps teaches the fundamentals of rowing, understanding that campers have probably never touched an oar before. Experienced rowers on our youth team assist the learn to row camps, mentoring new rowers. Rowers should be at least 12 years old or in 6th grade
 
 ### `r season("youth-summer", "year")` Summer Camp Offerings
 
